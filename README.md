@@ -27,15 +27,15 @@ Introduce briefly
 <!--START_SECTION:waka-->
 
 ```txt
-From: 05 May 2025 - To: 02 December 2026
+From: 05 May 2025 - To: 03 December 2026
 
-Total Time: 128 hrs 42 mins
+Total Time: 128 hrs 51 mins
 
-Python             32 hrs 15 mins        ██████░░░░░░░░░░░░░░░░░░░   24.09 %
-Markdown           20 hrs 51 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.57 %
-C++                15 hrs 7 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   11.30 %
-JavaScript         11 hrs 54 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   08.89 %
-JSON               6 hrs 58 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.21 %
+Python             32 hrs 16 mins        ██████░░░░░░░░░░░░░░░░░░░   24.08 %
+Markdown           20 hrs 55 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.61 %
+C++                15 hrs 7 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   11.29 %
+JavaScript         11 hrs 54 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   08.88 %
+JSON               6 hrs 58 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.20 %
 ```
 
 <!--END_SECTION:waka-->
